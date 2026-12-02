@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>M_NP_Watches</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Manrope:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<nav><a class="logo" href="#intro">M<b>_</b>NP<b>_</b>Watches</a>
+<ul><li><a href="#collection">Collection</a></li><li><a href="#intro">Craftsmanship</a></li><li><a href="#about-end">About</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+
+<section id="intro"><span id="about-end" style="position:absolute;top:calc(100% - 100vh);left:0"></span>
+<div class="stage" data-3d>
+<div class="hero-t" id="ht"><h1>Time is not just measured. It is experienced.</h1><p>Discover the collection of M_NP_Watches. Original watches, delivered across Serbia, Montenegro and Bosnia and Herzegovina.</p><div class="row"><a class="btn solid" href="#collection">Explore collection</a><a class="btn" id="go" href="#intro">Discover the craftsmanship</a></div></div>
+<div class="hint" id="hint">Scroll to take it apart</div>
+<svg id="ln" aria-hidden="true"></svg><div id="cos"></div>
+<a class="skip" href="#collection">Skip intro</a>
+<div class="about" id="about"><div id="abi"><small>M_NP_WATCHES</small><h2>Precision in every detail.</h2>
+<div class="tg"><div><h3>Original watches</h3><p>Carefully presented watch collections for men and women.</p></div><div><h3>Mechanism warranty</h3><p>Warranty on the mechanism, explained clearly before you order.</p></div><div><h3>Delivery</h3><p>Serbia 🇷🇸<br>Montenegro 🇲🇪<br>Bosnia and Herzegovina 🇧🇦</p></div><div><h3>Customer experience</h3><p>A simple, direct ordering process by message.</p></div></div>
+<p style="margin-top:44px"><a class="btn solid" href="#collection">Enter the collection</a></p></div></div>
+</div></section>
+
+<section id="collection">
+<h2>The collection.</h2>
+<div class="filters" id="filters" role="tablist"></div>
+<div class="gal"><div class="list" id="list"></div>
+<div class="show" id="show"><div id="showsvg"></div><span class="cap" id="showcap"></span></div></div>
+</section>
+
+<section class="trust" id="trust"><h2>Customer reviews.</h2><div class="rev" id="rev" style="margin-top:40px"></div></section>
+
+<section id="insta">
+<h2>Follow the art of time.</h2>
+<div class="ig" id="ig"></div>
+<a class="btn solid" href="https://www.instagram.com/m_np_watches" target="_blank" rel="noopener">Follow @m_np_watches</a>
+</section>
+
+<footer id="contact">
+<div><div class="logo">M<b>_</b>NP<b>_</b>Watches</div><p style="max-width:30ch">Original men’s and women’s watches. Delivery in Serbia, Montenegro and Bosnia and Herzegovina.</p></div>
+<div><h4>Navigate</h4><a href="#intro">Home</a><a href="#collection" data-f="men">Men’s collection</a><a href="#collection" data-f="women">Women’s collection</a><a href="#about-end">About us</a><a href="#contact">Contact</a></div>
+<div><h4>Social</h4><a href="https://www.instagram.com/m_np_watches" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/m_np_watches" target="_blank" rel="noopener">Facebook</a></div>
+<div><h4>Contact</h4><a id="fwa" href="#" target="_blank" rel="noopener">WhatsApp</a><a href="https://ig.me/m/m_np_watches" target="_blank" rel="noopener">Instagram direct</a></div>
+<div class="fine">© M_NP_Watches. Prices and availability are confirmed when you order.</div>
+</footer>
+
+<div id="dv" role="dialog" aria-modal="true" aria-label="Product detail"><button class="x" id="dx" aria-label="Close">×</button><div class="dv" id="dvb"></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/model-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
